@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.js
+*.d.ts
+*.js.map
+*.d.ts.map
+!eslint.config.mjs
+.env
+*.pfx
+*.p12
+*.pem
